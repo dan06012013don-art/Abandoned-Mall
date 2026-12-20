@@ -2,7 +2,26 @@
 # Minecraft Java 26.2. Run these commands in order in the target world.
 # Coordinates: footprint X=-60..59, Z=-60..59; ground Y=64.
 # WARNING: clears blocks only inside this 120x120 footprint above ground.
-fill -60 65 -60 59 100 59 air
+fill -60 65 -60 -49 82 59 air
+fill -60 83 -60 -49 100 59 air
+fill -48 65 -60 -37 82 59 air
+fill -48 83 -60 -37 100 59 air
+fill -36 65 -60 -25 82 59 air
+fill -36 83 -60 -25 100 59 air
+fill -24 65 -60 -13 82 59 air
+fill -24 83 -60 -13 100 59 air
+fill -12 65 -60 -1 82 59 air
+fill -12 83 -60 -1 100 59 air
+fill 0 65 -60 11 82 59 air
+fill 0 83 -60 11 100 59 air
+fill 12 65 -60 23 82 59 air
+fill 12 83 -60 23 100 59 air
+fill 24 65 -60 35 82 59 air
+fill 24 83 -60 35 100 59 air
+fill 36 65 -60 47 82 59 air
+fill 36 83 -60 47 100 59 air
+fill 48 65 -60 59 82 59 air
+fill 48 83 -60 59 100 59 air
 fill -60 64 -60 59 64 59 polished_andesite
 # Outer walls: dark deepslate brick base with alternating concrete pillars
 fill -60 65 -60 59 67 -60 deepslate_bricks
